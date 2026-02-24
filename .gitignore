@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.pth
+*.pt
+
+# Large datasets
+binary_dataset/
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Datasets (keep out of repo)
+binary_dataset/
+data/
+notebooks/binary_dataset_aug/
+notebooks/binary_dataset/
+notebooks/**/binary_dataset*/
+*.jpg
+*.jpeg
+*.png
+
+# Allow figures/results (even though images are ignored)
+!results/**/*.png
+!results/**/*.jpg
+!results/**/*.jpeg
+!notebooks/results/**/*.png
+!notebooks/results/**/*.jpg
+!notebooks/results/**/*.jpeg
